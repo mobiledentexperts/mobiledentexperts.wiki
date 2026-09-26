@@ -40,17 +40,17 @@ Even the most careful surfers can’t avoid every bump or scrape. That’s why k
 
 A standard ding repair San Clemente process usually includes:
 
-1. Assessment: Checking for hidden or waterlogged damage.
+1. **Assessment:** Checking for hidden or waterlogged damage.
 
-2. Drying: Ensuring the board is bone-dry before repair.
+2. **Drying:** Ensuring the board is bone-dry before repair.
 
-3. Sanding: Removing loose material and smoothing the area.
+3. **Sanding:** Removing loose material and smoothing the area.
 
-4. Filling: Using resin or epoxy to fill the ding.
+4. **Filling:** Using resin or epoxy to fill the ding.
 
-5. Laminating: Adding fiberglass for strength as needed.
+5. **Laminating:** Adding fiberglass for strength as needed.
 
-6. Finishing: Sanding, painting, or polishing for a seamless look.
+6. **Finishing:** Sanding, painting, or polishing for a seamless look.
 
 Many local repair experts use eco-friendlier resins and techniques that are better for you and for San Clemente’s famous marine life. [_**Contact Us**_](mailto:info@mobiledentexperts.com) today to schedule your ding repair and get your surfboard back in the water.
 
