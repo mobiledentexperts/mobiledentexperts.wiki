@@ -1,6 +1,6 @@
 _**Paintless Dent Removal Laguna Niguel offers a fast, cost-effective, and eco-friendly way to handle minor dents. Utilizing specialized tools, PDR Paintless Dent Removal for Cars restores your vehicle’s body without affecting the original paint, saving you time and money.**_
 
-<img width="1254" height="1254" alt="image21341654" src="https://github.com/user-attachments/assets/11a263d3-6d74-40b3-9ba5-d7b858c4af89" />
+<img width="800" height="800" alt="image2134165445" src="https://github.com/user-attachments/assets/79934f00-6ae7-4147-988e-b76f51418a61" />
 
 Picture this: you parked your car at the local grocery store, only to come back and spot a fresh dent on your once-flawless door. It happens to the best of us. Whether it's a rogue shopping cart or an accidental bump, dents are a frustratingly common issue. But before you stress about expensive repairs or lengthy shop visits, there's a smarter solution: **[Paintless Dent Removal Laguna Niguel](https://mobiledentexperts.com/dent-repair-near-me/laguna-niguel/)**. This technique, often called PDR paintless dent removal for cars, is changing the way car owners handle minor body damage.
 
@@ -38,7 +38,7 @@ Not every dent is created equal. Here’s a quick guide to what PDR can fix:
 
 **Table: Conventional Repairs vs. Paintless Dent Removal**
 
-<img width="1154" height="321" alt="Screenshot 2026-10-06 164934" src="https://github.com/user-attachments/assets/2e5ef4fb-9e6f-409b-b7fe-6fea2e8401c9" />
+<img width="900" height="250" alt="Screenshot 2026-10-06 164934" src="https://github.com/user-attachments/assets/029ce583-6f1d-4533-9da1-d24c4518a122" />
 
 **Real-World Example: From Dented to Dazzling**
 
