@@ -28,7 +28,7 @@ Paintless repair offers several advantages:
 * Better for resale and lease returns, since factory paint is valued by buyers and leasing companies.
 * Mobile service options, with some technicians able to work at your home or office.
 
-What Types of Damage Suit PDR?
+**What Types of Damage Suit PDR?**
 
 PDR is well suited to:
 
@@ -92,11 +92,11 @@ A final price is usually confirmed after the technician inspects the dent in per
 
 You cannot avoid every ding, but these habits reduce the risk:
 
-•	Park at the end of rows or away from cart corrals.
-•	Choose spaces next to curbs or walls when possible.
-•	Give extra space to vehicles with large doors.
-•	Use a garage or covered parking during hail storms.
-•	Be cautious in tight harbor or beach parking lots.
+* Park at the end of rows or away from cart corrals.
+* Choose spaces next to curbs or walls when possible.
+* Give extra space to vehicles with large doors.
+* Use a garage or covered parking during hail storms.
+* Be cautious in tight harbor or beach parking lots.
 
 **Lease Returns and Resale**
 
